@@ -1,2 +1,2 @@
-# Gena-ken
-Baby Gena who is fighting cancer since her birth.We could not do this till now with out your help
+# Gena Ken's Hope
+Baby Gena is fighting cancer since her birth. We could not do this until now without your help.
